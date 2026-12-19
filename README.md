@@ -19,20 +19,20 @@ Read the release notes for signing and compatibility details. Previews may have 
 
 Version 0.3.1 and newer check for updates on launch. To disable this or switch between Stable and Preview, open **Settings → Updates** with the button beside Theme or press ⌘, on Mac or Ctrl+, on Windows and choose Updates. Check manually in the application menu on macOS or Help on Windows. Select **Install and restart** to download and verify the update before installation.
 
-Install the DMG or EXE manually for your first install or when upgrading from an earlier preview to 0.3.1. The app archive, signatures and latest.json are for the built-in updater.
+Install the DMG or EXE manually for your first install or when upgrading from a version older than 0.3.1. The app archive, signatures and latest.json are for the built-in updater.
 
 ## Verify your download
 
 Download the matching `.sha256.txt` file alongside the installer. In Terminal on macOS, run the following from your download directory, substituting the version you downloaded.
 
 ```sh
-shasum -a 256 -c KnottyMap_0.3.1_universal.dmg.sha256.txt
+shasum -a 256 -c KnottyMap_0.3.2_universal.dmg.sha256.txt
 ```
 
 On Windows, compare the result of this PowerShell command with the checksum file.
 
 ```powershell
-(Get-FileHash .\KnottyMap_0.3.1_x64-setup.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KnottyMap_0.3.2_x64-setup.exe -Algorithm SHA256).Hash
 ```
 
 ## Privacy and feedback
