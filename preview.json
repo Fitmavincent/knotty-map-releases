@@ -1,0 +1,20 @@
+{
+  "version": "0.3.1",
+  "notes": "## What’s new\n\n- Open Settings with ⌘, on Mac or Ctrl+, on Windows to manage Code hosts, Models, Updates and Appearance.\n- Explain can use a Claude Code or Codex subscription. Sign in to Claude Code in your terminal or use the separate ChatGPT sign-in for Codex in Settings → Models. Check sign-in status and use Find models to troubleshoot discovery. Review the code before sending. Your plan’s limits apply. Gemini still requires an API key.\n- See inferred HTTP links across repositories when a frontend uses a public path from a `.env` file and a matching API route is found. Select a dashed link to inspect the evidence.\n- Use Back and Forward across the Code and CI/CD maps. Zoom with + and −, fit the map with 0 and press ? for keyboard shortcuts.\n\n## Installing and updating\n\nEarlier builds need one manual upgrade. Choose the universal DMG on macOS or the x64 setup EXE on Windows.\n\nStarting with 0.3.1, Knotty Map checks for updates at launch. In Settings → Updates, choose Stable or Preview or turn off launch checks. To check manually, use the application menu on Mac or Help on Windows. Review the notes and choose **Install and restart** when ready. Knotty Map verifies updater signatures on both platforms.\n\nThe Windows installer was cross-built on macOS. It has no Authenticode signature and has not been tested on a Windows PC. Windows may display a warning.",
+  "channel": "preview",
+  "pub_date": "2026-12-19T13:54:14.208Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1pVVXZBQlNaVEZuWmVEMC9mRUg3Wk9rWnROa3NCcFFEZXNKVWJLcTQwd2d4QlpEK1BZSkdGeWRpOGVMb1ZiUkFkTjVvTC93YVVWS2FVeDRuNkp6R0ZmUlVybDRGL0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg4NDU0CWZpbGU6S25vdHR5TWFwXzAuMy4xX3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjEKRzZhZ1RjZHU1U2F3dFFkTTNkM1p4L3JnS3d0aHhTMnBBbzRSbHloemRySmI3L2I5Zis2U1dnajhaVGV3RmRLaWt4YjBaUVQ1emFJWUFqQmtjaG1DQXc9PQo=",
+      "url": "https://github.com/Fitmavincent/knotty-map-releases/releases/download/v0.3.1/KnottyMap_0.3.1_universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1pVVXZBQlNaVEZuWmVEMC9mRUg3Wk9rWnROa3NCcFFEZXNKVWJLcTQwd2d4QlpEK1BZSkdGeWRpOGVMb1ZiUkFkTjVvTC93YVVWS2FVeDRuNkp6R0ZmUlVybDRGL0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg4NDU0CWZpbGU6S25vdHR5TWFwXzAuMy4xX3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjEKRzZhZ1RjZHU1U2F3dFFkTTNkM1p4L3JnS3d0aHhTMnBBbzRSbHloemRySmI3L2I5Zis2U1dnajhaVGV3RmRLaWt4YjBaUVQ1emFJWUFqQmtjaG1DQXc9PQo=",
+      "url": "https://github.com/Fitmavincent/knotty-map-releases/releases/download/v0.3.1/KnottyMap_0.3.1_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1pVVXZBQlNaVEZ4UGtVVHVxZGV1NlZ3UWRNV3hIdlp6VGtYZEdxQ29vRVphVFUzZElUZjRmZWZlRFVvaWlCZ1FWNC82aTdma2xZZjhjR0MzS1YvRktYK3JqK0NEWHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg4NDU0CWZpbGU6S25vdHR5TWFwXzAuMy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMQpkUVhmaDMyMUZNUU1henhMcFVpMHpqRGxiVkZEL2pJOWpoTjFRWWF1VlZ1d0tPYkl2QVNvOXJFMm1xWjlENjF4ZXdVM0JkSndrZVlzMnZRYjBLc09BUT09Cg==",
+      "url": "https://github.com/Fitmavincent/knotty-map-releases/releases/download/v0.3.1/KnottyMap_0.3.1_x64-setup.exe"
+    }
+  }
+}
