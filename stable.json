@@ -1,0 +1,20 @@
+{
+  "version": "0.3.2",
+  "notes": "## What’s new\n\nKnotty Map has a new folded K/M icon. Studio Light uses the light version. Studio Dark, Classic and the Cyberpunk themes use the dark version. The icon changes on the start screen, in the map header and in the Mac Dock or Windows title bar when you switch themes. Finder, Explorer and installers use the light icon.\n\n## Updating\n\nIn version 0.3.1, open **Settings → Updates** and check for updates on either Stable or Preview. Earlier versions need the universal DMG on macOS or the x64 setup EXE on Windows.\n\nThe Windows installer is cross-built on macOS. It has no Authenticode signature and has not been tested on a Windows PC. Windows may display a warning.\n\nVersion 0.3.2 uses the same signed packages as the preview. If you haven’t chosen an update channel, this build defaults to Preview. Choose **Stable** in **Settings → Updates** to receive only stable releases.",
+  "channel": "stable",
+  "pub_date": "2026-12-19T14:29:50.694Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1pVVXZBQlNaVENKQ3RSWjU2bnh6TUlKZHp5ZjE0YmlTdHY4b0RwWHovMkREY2pxR2owanFCemlNd3JYSFpmdUlTU0NFNWtTZS9WaGZIaTRmWWQrei9qN3c1SnhHcUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjkwNTkwCWZpbGU6S25vdHR5TWFwXzAuMy4yX3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjIKRTVtYUhvSmNlY05yR0gveDAreVU2Zkc4ZzFJT05hMTlzdXZ6K2ZxU09OeHBQZlFKeU5Vb2lsZCtGbmpLYnNFNWQ4MklKTzJWZ29wUnQyYUJUdWRRQkE9PQo=",
+      "url": "https://github.com/Fitmavincent/knotty-map-releases/releases/download/v0.3.2/KnottyMap_0.3.2_universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1pVVXZBQlNaVENKQ3RSWjU2bnh6TUlKZHp5ZjE0YmlTdHY4b0RwWHovMkREY2pxR2owanFCemlNd3JYSFpmdUlTU0NFNWtTZS9WaGZIaTRmWWQrei9qN3c1SnhHcUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjkwNTkwCWZpbGU6S25vdHR5TWFwXzAuMy4yX3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjIKRTVtYUhvSmNlY05yR0gveDAreVU2Zkc4ZzFJT05hMTlzdXZ6K2ZxU09OeHBQZlFKeU5Vb2lsZCtGbmpLYnNFNWQ4MklKTzJWZ29wUnQyYUJUdWRRQkE9PQo=",
+      "url": "https://github.com/Fitmavincent/knotty-map-releases/releases/download/v0.3.2/KnottyMap_0.3.2_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1pVVXZBQlNaVEFPbHdYRlpyRnhDWjBMQTByZ0FMUnlITmpWM2o4Y3A3NHZkU1QxTFZmOXJ0TEpRTXBOazFnRzRBUC9pZjUwc24yUzl1bFFtZDcxbUd3NXoxMzZaSWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjkwNTkwCWZpbGU6S25vdHR5TWFwXzAuMy4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMgpkM3crQUlZQlRwLzZGVWJvRDZNWVdRUjR4UGhWdVpURzlNWllGZ2xPL3FkNVFkdzFmdXF6aExHVU84V2tpeEhnRmpGUVdsbkxabDZsVE5td1IrdnRDUT09Cg==",
+      "url": "https://github.com/Fitmavincent/knotty-map-releases/releases/download/v0.3.2/KnottyMap_0.3.2_x64-setup.exe"
+    }
+  }
+}
