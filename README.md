@@ -26,13 +26,13 @@ Install the DMG or EXE manually for your first install or when upgrading from a 
 Download the matching `.sha256.txt` file alongside the installer. In Terminal on macOS, run the following from your download directory, substituting the version you downloaded.
 
 ```sh
-shasum -a 256 -c KnottyMap_0.3.2_universal.dmg.sha256.txt
+shasum -a 256 -c KnottyMap_0.3.3_universal.dmg.sha256.txt
 ```
 
 On Windows, compare the result of this PowerShell command with the checksum file.
 
 ```powershell
-(Get-FileHash .\KnottyMap_0.3.2_x64-setup.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KnottyMap_0.3.3_x64-setup.exe -Algorithm SHA256).Hash
 ```
 
 ## Privacy and feedback
