@@ -26,16 +26,22 @@ Install the DMG or EXE manually for your first install or when upgrading from a 
 Download the matching `.sha256.txt` file alongside the installer. In Terminal on macOS, run the following from your download directory, substituting the version you downloaded.
 
 ```sh
-shasum -a 256 -c KnottyMap_0.4.0_universal.dmg.sha256.txt
+shasum -a 256 -c KnottyMap_0.4.1_universal.dmg.sha256.txt
 ```
 
 On Windows, compare the result of this PowerShell command with the checksum file.
 
 ```powershell
-(Get-FileHash .\KnottyMap_0.4.0_x64-setup.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KnottyMap_0.4.1_x64-setup.exe -Algorithm SHA256).Hash
 ```
 
-## Privacy and feedback
+## Support and feedback
+
+Choose **Support** beside Settings or **Help → Contact support**. When private support is available, the app opens Orange Pulse in your browser. Choose **Private support** or **Suggest an idea**. Use the same browser profile to check replies. Orange Sparks Studio saves messages in its private support inbox. If forwarding is enabled, its team also receives a copy in a restricted Discord forum. You do not need a Discord account.
+
+**Public feedback** lets you review an issue and copy it to GitHub. You decide what to publish. Keep credentials, private code and security reports out of both channels.
+
+## Privacy
 
 Local maps work offline. Opening a Git URL, connecting a code host and using Explain are optional. Explain can use a local model or send your reviewed request to Anthropic, OpenAI or Google with your API key. Check for private code and secrets before sending. API charges may apply. In **Settings → Models**, you can also use a supported Claude Code or Codex subscription. Codex uses a separate ChatGPT sign-in for Knotty Map. Your plan’s limits apply. Manage accounts under **Code hosts** and themes under **Appearance**.
 
